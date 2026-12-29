@@ -1,5 +1,5 @@
 name: Deploy VHire platform preview
-# Refresh preview after AI-only room rendering typecheck fix.
+# Refresh preview after LiveKit credential compatibility and room retry fixes.
 # Rebuilds the platform from VHire phase-1/secure-foundation.
 
 on:
