@@ -1,5 +1,5 @@
 name: Deploy VHire platform preview
-# Refresh preview after resumable interview and clearer error handling fixes.
+# Refresh preview after Talent Passport clarity and recruiter interview report improvements.
 # Rebuilds the platform from VHire phase-1/secure-foundation.
 
 on:
