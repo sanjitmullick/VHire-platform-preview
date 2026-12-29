@@ -1,5 +1,5 @@
 name: Deploy VHire platform preview
-# Refresh preview after the candidate/recruiter role-lock update.
+# Refresh preview after recruiter sourcing and newline fixes.
 # Rebuilds the platform from VHire phase-1/secure-foundation.
 
 on:
