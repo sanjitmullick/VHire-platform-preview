@@ -1,4 +1,5 @@
 name: Deploy VHire platform preview
+# Rebuilds the platform from VHire phase-1/secure-foundation.
 
 on:
   push:
