@@ -1,0 +1,66 @@
+name: Deploy VHire platform preview
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out preview repository
+        uses: actions/checkout@v4
+
+      - name: Check out VHire platform source
+        uses: actions/checkout@v4
+        with:
+          repository: sanjitmullick/VHire
+          ref: phase-1/secure-foundation
+          path: source
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: source/platform/package-lock.json
+
+      - name: Install dependencies
+        working-directory: source/platform
+        run: npm install
+
+      - name: Build platform
+        working-directory: source/platform
+        env:
+          VITE_SUPABASE_URL: https://liqaguhdvtvrmdlzccfw.supabase.co
+          VITE_SUPABASE_ANON_KEY: sb_publishable_anRztfgdscVWdj3ou3vtkA_6bGEQH5-
+        run: |
+          npm run build -- --base=/VHire-platform-preview/
+          cp dist/index.html dist/404.html
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: source/platform/dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
