@@ -1,5 +1,5 @@
 name: Deploy VHire platform preview
-# Refresh preview after enabling recruiter participation in live interviews.
+# Refresh preview after stabilising adaptive interview orchestration.
 # Rebuilds the platform from VHire phase-1/secure-foundation.
 
 on:
