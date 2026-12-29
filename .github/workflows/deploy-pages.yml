@@ -1,5 +1,5 @@
 name: Deploy VHire platform preview
-# Refresh preview after LiveKit credential compatibility and room retry fixes.
+# Refresh preview after LiveKit and voice-input reliability fixes.
 # Rebuilds the platform from VHire phase-1/secure-foundation.
 
 on:
