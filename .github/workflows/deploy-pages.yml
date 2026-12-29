@@ -1,5 +1,5 @@
 name: Deploy VHire platform preview
-# Refresh preview after candidate applications automatically open and start role interviews.
+# Refresh preview after correcting the automatic candidate interview launch.
 # Rebuilds the platform from VHire phase-1/secure-foundation.
 
 on:
