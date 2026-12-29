@@ -1,5 +1,5 @@
 name: Deploy VHire platform preview
-# Refresh preview after LiveKit and voice-input reliability fixes.
+# Refresh preview after recruiter sourcing search empty-state fix.
 # Rebuilds the platform from VHire phase-1/secure-foundation.
 
 on:
