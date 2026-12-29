@@ -1,5 +1,5 @@
 name: Deploy VHire platform preview
-# Refresh preview after separating AI interview flow from video availability.
+# Refresh preview after session privacy and interview reliability fixes.
 # Rebuilds the platform from VHire phase-1/secure-foundation.
 
 on:
