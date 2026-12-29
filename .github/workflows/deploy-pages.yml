@@ -1,5 +1,5 @@
 name: Deploy VHire platform preview
-# Refresh preview after recruiter sourcing search empty-state fix.
+# Refresh preview after resumable interview and clearer error handling fixes.
 # Rebuilds the platform from VHire phase-1/secure-foundation.
 
 on:
